@@ -290,6 +290,10 @@ section{padding:clamp(60px,10vh,120px) 0}
 .app-shot{display:block;width:100%;height:200px;object-fit:cover;object-position:top;border-radius:12px;border:1px solid rgba(0,0,0,.1)}
 .app-link{font-weight:700;margin-top:auto}
 .card.span-3{grid-column:1/-1}
+.card-grid.six-grid{grid-template-columns:repeat(6,1fr)}
+.six-grid .c3{grid-column:span 3}
+.six-grid .c2{grid-column:span 2}
+@media(max-width:880px){.six-grid .c3,.six-grid .c2{grid-column:span 6}}
 @media(max-width:880px){.card.span-3{grid-column:auto}}
 .tf-feat a{text-decoration:none;color:var(--white)}
 .tf-feat a:hover{color:var(--mint)}
@@ -304,7 +308,7 @@ section{padding:clamp(60px,10vh,120px) 0}
     <nav class="nav-links" id="navLinks">
       <a href="#about">About</a>
       <a href="#learning">Learning Samples</a>
-      <a href="#products">AI Builds</a>
+      <a href="#products">Apps</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact" class="nav-cta">Let's Connect</a>
@@ -373,7 +377,7 @@ section{padding:clamp(60px,10vh,120px) 0}
       <div class="about-text">
         <p>I've been the educator on the other side of the product. As a <strong>principal</strong> I led our IXL rollout from pilot to district-wide and took a full staff from <strong>0% to 86% daily AI use</strong> in 15 months with no mandates. Nobody had to use it, so the training had to earn its place: short pilots, hands-on sessions, support docs and weekly check-ins on what was saving teachers time.</p>
         <p>As <strong>Virtual Learning Academy Coordinator</strong> I trained every staff member and grader on our LMS, built self-service support sites, designed onboarding for new families and gave the grading teachers feedback on their work. Before that I taught for 13 years and built more than 20 courses.</p>
-        <p>Now at <strong>ZenFrog AI</strong>, a division of ZenFrog LLC, I design and build learning end to end with AI: an 8-session course with 34 lessons and 258 practice questions, a study app a fire-safety company's team uses for licensing exams, and the short lessons and job aids below. AI does the heavy lifting. A person makes the call.</p>
+        <p>Now at <strong>ZenFrog AI</strong>, a division of ZenFrog LLC, I design and build learning end to end with AI: an 8-session course with 34 lessons and 258 practice questions, Fire Extinguisher Exam Prep, a study app a fire-safety company's team uses for licensing exams, and the short lessons and job aids below. AI does the heavy lifting. A person makes the call.</p>
         <p>M.Ed. in Educational Technology, an MBA and 8 years leading staff.</p>
       </div>
       <div>
@@ -432,17 +436,15 @@ section{padding:clamp(60px,10vh,120px) 0}
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">ZenFrog AI · Built and In Use</span>
-      <h2>AI <span class="accent">products</span> &amp; client work.</h2>
-      <p>Finished tools and client work that people use today, with a link where there is one.</p>
+      <h2>Apps <span class="accent">in use</span>.</h2>
+      <p>Five apps on the App Store, built in SwiftUI with Claude Code.</p>
     </div>
-    <div class="card-grid">
-            <div class="card"><div class="kicker">AI Agent</div><div class="app-head"><img src="img/apps/decisiondesk-icon.webp" alt="Decision Desk icon"><h3>Decision Desk</h3></div><p class="desc">Finds and ranks leads, too many to review by hand.</p><img class="app-shot" src="img/apps/decisiondesk-screen.webp" alt="Decision Desk screenshot" loading="lazy"><ul class="list-arrow"><li>Model answers narrow judgment questions with a confidence level</li><li>Code makes the final call</li><li>Low-confidence cases go to a person</li></ul></div>
-      <div class="card"><div class="kicker">App Store</div><div class="app-head"><img src="img/apps/f3q-icon.webp" alt="F3 Q Sheet: Workout Leader icon"><h3>F3 Q Sheet: Workout Leader</h3></div><p class="desc">Plan and lead an F3 workout from a 100-workout library, with timers for each part.</p><img class="app-shot" src="img/apps/f3q-screen.webp" alt="F3 Q Sheet: Workout Leader screenshot" loading="lazy"><ul class="list-arrow"><li>Built in SwiftUI with Claude Code</li><li>Approved by F3 leadership to use official branding</li></ul><a class="app-link" href="https://apps.apple.com/us/app/f3-q-sheet-workout-leader/id6821222445" target="_blank" rel="noopener">View on the App Store →</a></div>
-      <div class="card"><div class="kicker">App Store</div><div class="app-head"><img src="img/apps/gains-icon.webp" alt="Gains in Progress icon"><h3>Gains in Progress</h3></div><p class="desc">A fitness app with a 200-lift library, workout history and goal-based plans.</p><img class="app-shot" src="img/apps/gains-screen.webp" alt="Gains in Progress screenshot" loading="lazy"><ul class="list-arrow"><li>Built in SwiftUI with Claude Code</li><li>Data stays on the device</li></ul><a class="app-link" href="https://apps.apple.com/us/app/gains-in-progress/id6815092042" target="_blank" rel="noopener">View on the App Store →</a></div>
-      <div class="card"><div class="kicker">App Store</div><div class="app-head"><img src="img/apps/nownext-icon.webp" alt="NowNext icon"><h3>NowNext</h3></div><p class="desc">An ADHD planner with a daily pick-3, a focus timer and routines.</p><img class="app-shot" src="img/apps/nownext-screen.webp" alt="NowNext screenshot" loading="lazy"><ul class="list-arrow"><li>Built in SwiftUI with Claude Code</li><li>One-time purchase, no ads, no account</li></ul><a class="app-link" href="https://apps.apple.com/us/app/nownext-adhd-planner/id6820627273" target="_blank" rel="noopener">View on the App Store →</a></div>
-      <div class="card"><div class="kicker">Client App</div><div class="app-head"><img src="img/apps/exam-icon.webp" alt="Exam in Progress icon"><h3>Exam in Progress</h3></div><p class="desc">An exam study app a fire-safety company's team uses to prepare for NFPA 10 licensing exams.</p><ul class="list-arrow"><li>Built from the code book</li><li>Multiple choice, field scenarios, weak-spot tracking</li><li>Used by the team to prepare for licensing exams</li></ul></div>
-                        <div class="card"><div class="kicker">Client Research</div><h3>Auction Company SEO</h3><p class="desc">A young auction company didn't know where it stood online or what to fix first.</p><ul class="list-arrow"><li>Sourced audit and 90-day plan</li><li>Led to a website upgrade and increased traffic</li></ul></div>
-      <div class="card span-3"><div class="kicker">How I Keep AI Accurate</div><h3>Guardrails in every build</h3><p class="desc">The same rules I teach teams, built into the tools I ship.</p><ul class="list-arrow"><li>Every claim gets a source</li><li>A person approves before anything ships</li><li>Code makes the final call, not the model</li><li>Apps keep data on the device</li></ul></div>
+    <div class="card-grid six-grid">
+      <div class="card c3"><div class="kicker">App Store · iPhone</div><div class="app-head"><img src="img/apps/fireexam-icon.webp" alt="Fire Extinguisher Exam Prep icon"><h3>Fire Extinguisher Exam Prep</h3></div><p class="desc">An NFPA 10 study guide for extinguisher techs, built from the code book. A fire-safety company's team uses it to prepare for licensing exams.</p><img class="app-shot" src="img/apps/fireexam-screen.webp" alt="Fire Extinguisher Exam Prep screenshots" loading="lazy"><ul class="list-arrow"><li>Lessons, a Quick 10 drill and an exam readiness score</li><li>Multiple choice, field scenarios and weak-spot tracking</li><li>Tap any term to get its definition</li></ul></div>
+      <div class="card c3"><div class="kicker">App Store · iPad</div><div class="app-head"><img src="img/apps/zfauto-icon.webp" alt="ZenFrog Business Automation icon"><h3>ZenFrog Business Automation</h3></div><p class="desc">Asks a small business owner what eats their time each week, then points them to the 3 automations worth setting up first.</p><img class="app-shot" src="img/apps/zfauto-screen.webp" alt="ZenFrog Business Automation screenshots" loading="lazy"><ul class="list-arrow"><li>Built for iPad in SwiftUI with Claude Code</li><li>Picks from a checklist of weekly time drains</li></ul></div>
+      <div class="card c2"><div class="kicker">App Store</div><div class="app-head"><img src="img/apps/gains-icon.webp" alt="Gains in Progress icon"><h3>Gains in Progress</h3></div><p class="desc">A fitness app with a 200-lift library, workout history and goal-based plans.</p><img class="app-shot" src="img/apps/gains-screen.webp" alt="Gains in Progress screenshot" loading="lazy"><ul class="list-arrow"><li>Built in SwiftUI with Claude Code</li><li>Data stays on the device</li></ul><a class="app-link" href="https://apps.apple.com/us/app/gains-in-progress/id6815092042" target="_blank" rel="noopener">View on the App Store →</a></div>
+      <div class="card c2"><div class="kicker">App Store</div><div class="app-head"><img src="img/apps/nownext-icon.webp" alt="NowNext icon"><h3>NowNext: ADHD Planner</h3></div><p class="desc">An ADHD planner with a daily pick-3, a focus timer and routines.</p><img class="app-shot" src="img/apps/nownext-screen.webp" alt="NowNext screenshot" loading="lazy"><ul class="list-arrow"><li>Built in SwiftUI with Claude Code</li><li>One-time purchase, no ads, no account</li></ul><a class="app-link" href="https://apps.apple.com/us/app/nownext-adhd-planner/id6820627273" target="_blank" rel="noopener">View on the App Store →</a></div>
+      <div class="card c2"><div class="kicker">App Store</div><div class="app-head"><img src="img/apps/f3q-icon.webp" alt="F3 Q Sheet: Workout Leader icon"><h3>F3 Q Sheet: Workout Leader</h3></div><p class="desc">Plan and lead an F3 workout from a 100-workout library, with timers for each part.</p><img class="app-shot" src="img/apps/f3q-screen.webp" alt="F3 Q Sheet: Workout Leader screenshot" loading="lazy"><ul class="list-arrow"><li>Built in SwiftUI with Claude Code</li><li>Approved by F3 leadership to use official branding</li></ul><a class="app-link" href="https://apps.apple.com/us/app/f3-q-sheet-workout-leader/id6821222445" target="_blank" rel="noopener">View on the App Store →</a></div>
     </div>
   </div>
 </section>
@@ -465,12 +467,8 @@ section{padding:clamp(60px,10vh,120px) 0}
           <div class="exp-role">Founder, ZenFrog AI</div>
           <ul class="exp-points">
             <li>Designed and built ZenFrog AI, a full AI course that takes learners from beginner to finished builds: 8 sessions, 34 lessons, 8 builds with Claude and ChatGPT steps, 258 practice questions and a mock assessment.</li>
-            <li>Built Exam in Progress from the NFPA 10 code book, a study app with multiple choice, field scenarios and weak-spot tracking that a fire-safety company's team uses to prepare for licensing exams. Also create and release the company's social media content.</li>
-            <li>Built ZenFrog Studio, a Mac AI video editor in use through 20+ releases: Claude decides the cuts, code renders captions, graphics and music, and access is limited to one folder with automatic face blurring.</li>
-            <li>Built Decision Desk, an AI lead-scoring agent: the model answers narrow judgment questions, code makes the final call, and low-confidence leads go to a person.</li>
-            <li>Shipped 3 iPhone apps to the App Store, built in SwiftUI with Claude Code: F3 Q Sheet: Workout Leader, Gains in Progress and NowNext.</li>
-            <li>Wrote 63 custom Claude skills for SEO audits, competitor research, proposals and content, tested against test cases; every finding links to its source and a person signs off before anything ships.</li>
-            <li>Ran SEO for an auction company: a fully sourced audit and 90-day plan that led to a website upgrade and increased traffic.</li>
+            <li>Built Fire Extinguisher Exam Prep, an NFPA 10 study app on the App Store built from the code book, with field scenarios and weak-spot tracking; a fire-safety company's team uses it to prepare for licensing exams. Also create and release the company's social media content.</li>
+            <li>Shipped 5 apps to the App Store, built in SwiftUI with Claude Code: Fire Extinguisher Exam Prep, ZenFrog Business Automation (iPad), Gains in Progress, NowNext: ADHD Planner and F3 Q Sheet: Workout Leader.</li>
           </ul>
         </div>
       </div>
@@ -673,7 +671,7 @@ section{padding:clamp(60px,10vh,120px) 0}
       <a href="#about">About</a>
       <a href="#learning">Learning Samples</a>
       <a href="#experience">Experience</a>
-      <a href="#products">AI Builds</a>
+      <a href="#products">Apps</a>
       <a href="mailto:dane@zenfrog.ltd">Email</a>
     </div>
   </div>
